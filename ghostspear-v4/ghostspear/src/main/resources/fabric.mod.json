@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "ghostspear",
+  "version": "${version}",
+  "name": "Ghost Spear",
+  "description": "A diamond Ghost Spear: lunge to leave a frozen body behind while you roam invisibly, then hit someone with a charge attack to snap back and one-shot them.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.ghostspear.GhostSpearMod"] },
+  "mixins": ["ghostspear.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
